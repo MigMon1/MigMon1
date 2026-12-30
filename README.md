@@ -16,7 +16,7 @@ First-year Biomedical Engineering student at Universidad Carlos III de Madrid. I
 - **Harvard's CS50x, CS50 Web and CS50 AI**, all completed before university
 - **Algorithms and C++ course** by the Spanish Olympiad in Informatics (OIE), 2025
 - **Student delegate** and member of START UC3M, the university's entrepreneurship association
-- Eleven years of formal piano studies
+- **Grado Profesional in piano** (professional-level conservatory diploma), after ten years of study
 
 ### Tools I use
 
