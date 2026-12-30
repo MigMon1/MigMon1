@@ -5,7 +5,7 @@ First-year Biomedical Engineering student at Universidad Carlos III de Madrid. I
 ### What I've built
 
 - **[Notavia](https://www.notavia.es)**: helps Spanish teachers create and grade exams with AI, on top of a bank of 6,000+ official university-entrance exam questions. Solo project. [How it works →](https://github.com/MigMon1/notavia-showcase)
-- **[UPRA](https://upra.fly.dev)**: website and admin panel for an animal rescue association in Málaga. In production since 2025, and I still maintain it.
+- **[UPRA](https://upra.fly.dev)**: website and admin panel for an animal rescue association in Málaga. In production since 2025, and I still maintain it. [How it works →](https://github.com/MigMon1/upra-showcase)
 - **[CircadianPath](https://play.google.com/store/apps/details?id=com.anonymous.CircadianPath)**: Android app that plans your day around your body clock. 100+ downloads and 10+ paying subscribers. Built with a friend. [How it works →](https://github.com/MigMon1/circadianpath-showcase)
 
 ### Along the way
